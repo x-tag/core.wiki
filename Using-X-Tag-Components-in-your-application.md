@@ -54,8 +54,6 @@ grunt.loadNpmTasks('grunt-smush-components');
 
 Next, inside your application add js and css references to those files in the ```<head>``` of your index.html or main template.  That is it! 
 
-Yes, this is a lot of boiler plate for now, but we are actively working to streamline this process and create an X-Tag application template that will have everything setup for you. 
-
 
 ## How do I add a new component?
 
