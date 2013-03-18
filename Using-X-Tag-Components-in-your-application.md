@@ -17,7 +17,7 @@ Using NPM, download and install the following tools and dependencies by running:
 $ npm install bower -g   // install globally since you'll probably be using this tool in more than one project
 $ npm install grunt-cli -g  // install globally too, it's that cool!
 $ npm install grunt --save-dev -g  //  save to devDependencies and global
-$ npm install grunt-smush-components --save-dev   // This is our grunt helper that builds all of your components and smushes them into one file that you can place into your ./public/js and ./public/css folders
+$ npm install grunt-smush-components --save-dev   // This is our grunt helper that builds all of your components
 $ npm install grunt-contrib-concat --save-dev  // Concatenation tool
 $ npm install grunt-contrib-jshint --save-dev  // Keep your code lint free
 ```
