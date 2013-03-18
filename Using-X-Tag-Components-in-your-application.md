@@ -24,7 +24,7 @@ $ npm install grunt-contrib-jshint --save-dev  // Keep your code lint free
 
 Now that you're armed with these tools, lets add X-Tag to your project.
 
-```
+```shell
 $ bower install x-tag-core    // this will download our core library and the document.register polyfill library.
 ```
 
@@ -36,7 +36,7 @@ Lets use the Grunt library `grunt-smush-components` to build these dependencies.
 
 Inside your ./Gruntfile.js add the following.
 
-```
+```javascript
 grunt.initConfig({
  'smush-components':{
   options:{
@@ -61,7 +61,7 @@ Yes, this is a lot of boiler plate for now, but we are actively working to strea
 
 If you followed the steps above, then you all you have to do is find a component that you would like to use and run the following commands:
 
-```
+```shell
 $ bower install x-tag-accordion  // downloads x-accordion to ./components/
 $ grunt smush-components       // rebuilds the components files including x-accordion
 ```
@@ -69,7 +69,7 @@ $ grunt smush-components       // rebuilds the components files including x-acco
 ## How do I find more X-Tag components?
 
 Use Bower search:
-```
+```shell
 $ bower search x-tag   // lists all x-tag components
 ```
 **OR**
