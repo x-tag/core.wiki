@@ -10,7 +10,7 @@
 
 ## Adding X-Tag to your project
 
-X-Tag uses [Bower Package Manager](http://twitter.github.com/bower/) and [Gruntjs ](http://gruntjs.com/) to download and build the script dependencies.  Everything will be downloaded to your bower components location, which by default is ./components/
+X-Tag uses [Bower Package Manager](http://twitter.github.com/bower/) and [Gruntjs ](http://gruntjs.com/) to download and build the script dependencies.  Everything will be downloaded to your Bower components location, which by default is ./components/
 
 Using NPM, you can download and install the following tools and dependencies by running:
 ```
@@ -68,10 +68,10 @@ $ grunt smush-components       // rebuilds the components files including x-acco
 
 ## How do I find more X-Tag components?
 
-You can use bower search:
+Use Bower search:
 ```
 $ bower search x-tag   // lists all x-tag components
 ```
 **OR**
 
-You can checkout our official [X-Tag Registry](http://registry.x-tags.org/)
+Checkout our official [X-Tag Registry](http://registry.x-tags.org/)
