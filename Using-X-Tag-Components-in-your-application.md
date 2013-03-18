@@ -10,7 +10,7 @@
 
 ## Adding X-Tag to your project
 
-X-Tag uses [Bower Package Manager](http://twitter.github.com/bower/) and [Gruntjs ](http://gruntjs.com/) to download and build the script dependencies.  Everything will be downloaded to your Bower components location, which by default is ./components/
+X-Tag uses [Bower Package Manager](http://twitter.github.com/bower/) and [Gruntjs ](http://gruntjs.com/) to download and build the script dependencies. 
 
 Using NPM, download and install the following tools and dependencies by running:
 ```javascript
