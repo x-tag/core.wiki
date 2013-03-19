@@ -1,1 +1,1 @@
-Welcome to the core wiki!
+[Adding X-Tag components to your applications](https://github.com/x-tag/core/wiki/Using-X-Tag-Components-in-Your-Application)
