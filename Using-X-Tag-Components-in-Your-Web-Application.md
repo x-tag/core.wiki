@@ -72,4 +72,4 @@ $ bower search x-tag   // lists all x-tag components
 ```
 **OR**
 
-Checkout our official [X-Tag Registry](http://registry.x-tags.org/)
+Check out our official [X-Tag Registry](http://registry.x-tags.org/)
