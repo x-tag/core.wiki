@@ -7,7 +7,8 @@
 [Gruntjs ](http://gruntjs.com/)
 
 
-** Start with our Repo-Stub **
+**Start with our Repo-Stub**
+
 Fork and rename the [repo stub](https://github.com/x-tag/web-component-stub)
 
 Clone your new repo
