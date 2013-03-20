@@ -38,6 +38,9 @@ $ grunt build
 
 ## Write your component
 
+### Best Practices
+ etc.. etc..
+
 ### Updating .json files
 Once you finish coding your component, don't forget to update the .json files.  Yes, there are three of them, yes it sucks.  We will create a grunt task soon to streamline it.
 
