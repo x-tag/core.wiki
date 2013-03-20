@@ -1,3 +1,13 @@
+**Requirements:**
+
+[Nodejs and NPM](http://nodejs.org/)
+
+[Bower Package Manager](http://twitter.github.com/bower/)
+
+[Gruntjs ](http://gruntjs.com/)
+
+
+** Start with our Repo-Stub **
 Fork and rename the [repo stub](https://github.com/x-tag/web-component-stub)
 
 Clone your new repo
@@ -13,5 +23,4 @@ Share it
   - publish on registry.x-tags.org
 
 Support it
-
 
