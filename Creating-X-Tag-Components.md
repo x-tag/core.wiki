@@ -57,6 +57,7 @@ $ grunt bump:patch
 
 // Update the code
 $ git push origin master
+```
 
 ## Share
 
