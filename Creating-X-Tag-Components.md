@@ -39,7 +39,7 @@ $ grunt build
 ## Write your component
 
 ### Updating .json files
-Once you finish coding your component, don't forget to update the .json files.  Yes there are three of them, yes it sucks, but it's necessary for now.  
+Once you finish coding your component, don't forget to update the .json files.  Yes, there are three of them, yes it sucks.  We will create a grunt task soon to streamline it.
 
 `package.json` is used by NPM to manage dependencies like Bower, Grunt and grunt related plugins.
 
