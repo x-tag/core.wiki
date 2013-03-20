@@ -74,6 +74,7 @@ $ bower install [unique-component-name]
 See [this link](https://github.com/x-tag/core/wiki/Using-X-Tag-Components-in-your-application) for more details.
 
 ### X-Tag Registry
+
 To list your component in the X-Tag Registry you'll need to add a Github.com POST-COMMIT hook.
 
 Read the top section on [Adding a Hook](https://help.github.com/articles/post-receive-hooks)
