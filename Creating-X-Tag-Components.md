@@ -45,7 +45,7 @@ Once you finish coding your component, don't forget to update the .json files.  
 
 `component.json` is used by Bower to download other components your component may rely on.  For example, `x-tag-core`.
 
-`xtag.json` is used by the [X-Tag Registry](http://registry.x-tags.org)
+`xtag.json` is used by [X-Tag Registry](http://registry.x-tags.org).
 
 
 ### Tag it
@@ -82,7 +82,7 @@ Read the top section on [Adding a Hook](https://help.github.com/articles/post-re
 
 Add this `http://registry.x-tags.orb/customtag` URL as a WebHook
 
-The registry only responds to tags in the following format xtag-vX.X.X.  This means that if you're updating to master or other branches or tags, the registry will ignore it.  If you want to tell the registry to update its information about your component, you have to use that tag format.  We also have a Grunt task that will automatically bump the version and create a tag.
+The registry only responds to tags in the following format xtag-vX.X.X.  This means that if you're updating master or other branches the registry will ignore it.  If you want to tell the registry to update its information about your component, you have to use that tag format.  We also have a Grunt task that will automatically bump the version and create an appropriate tag.
 
 ```shell
 // Bump version and create a tag
