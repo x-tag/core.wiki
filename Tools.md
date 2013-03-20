@@ -4,7 +4,7 @@
 
 [Gruntjs ](http://gruntjs.com/)
 
-## Install tools
+## Install
 
 X-Tag uses [Bower Package Manager](http://twitter.github.com/bower/) and [Gruntjs ](http://gruntjs.com/) to download and build the script dependencies. 
 
