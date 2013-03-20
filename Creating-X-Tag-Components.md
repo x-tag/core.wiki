@@ -41,11 +41,11 @@ $ grunt build
 ### Updating .json files
 Once you finish coding your component, don't forget to update the .json files.  Yes there are three of them, yes it sucks, but it's necessary for now.  
 
-package.json is used by NPM to manage dependencies like Bower, Grunt and grunt related plugins.
+`package.json` is used by NPM to manage dependencies like Bower, Grunt and grunt related plugins.
 
-component.json is used to briby Bower to 
+`component.json` is used by Bower to download other components your component may rely on.  For example, `x-tag-core`.
 
-xtag.json is used by the [X-Tag Registry](http://registry.x-tags.org)
+`xtag.json` is used by the [X-Tag Registry](http://registry.x-tags.org)
 
 
 ### Tag it
