@@ -1,0 +1,1 @@
+[This page has moved. Click here to be redirected.](https://github.com/x-tag/core/wiki/Using-our-Web-Components-in-Your-Application)
