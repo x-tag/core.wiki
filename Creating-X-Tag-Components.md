@@ -83,7 +83,7 @@ To list your component in the X-Tag Registry you'll need to add a Github.com POS
 
 Read the top section on [Adding a Hook](https://help.github.com/articles/post-receive-hooks)
 
-Add this `http://registry.x-tags.orb/customtag` URL as a WebHook
+Add this `http://registry.x-tags.org/customtag` URL as a WebHook
 
 The registry only responds to tags in the following format xtag-vX.X.X.  This means that if you're updating master or other branches the registry will ignore it.  If you want to tell the registry to update its information about your component, you have to use that tag format.  We also have a Grunt task that will automatically bump the version and create an appropriate tag.
 
