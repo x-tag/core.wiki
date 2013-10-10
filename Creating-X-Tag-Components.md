@@ -46,7 +46,7 @@ Once you finish coding your component, don't forget to update the .json files.  
 
 `package.json` is used by NPM to manage dependencies like Bower, Grunt and grunt related plugins.
 
-`component.json` is used by Bower to download other components your component may rely on.  For example, `x-tag-core`.
+`bower.json` is used by Bower to download other components your component may rely on.  For example, `x-tag-core`.
 
 `xtag.json` is used by [X-Tag Registry](http://registry.x-tags.org).
 
@@ -54,12 +54,13 @@ Once you finish coding your component, don't forget to update the .json files.  
 ### Tag it
 We have a special grunt task just for this.
 ```shell
-// This will increment the version number in all .json files by 0.0.1, create a tag and a commit.
-// The tag is in this format `xtag-vX.X.X`.  X-Tag Registry only acts on tags in this format.
+# This will increment the version number in all .json files by 0.0.1, create a tag and a commit.
 $ grunt bump:patch
 
-// Update the code
+# Update the code
 $ git push origin master
+# Push tag
+$ git push --tags
 ```
 
 ## Share
@@ -76,30 +77,3 @@ Once it's published to Bower, you can use it your other projects by running
 $ bower install [unique-component-name]
 ```
 See [this link](https://github.com/x-tag/core/wiki/Using-X-Tag-Components-in-your-application) for more details.
-
-### X-Tag Registry
-
-To list your component in the X-Tag Registry you'll need to add a Github.com POST-COMMIT hook.
-
-Read the top section on [Adding a Hook](https://help.github.com/articles/post-receive-hooks)
-
-Add this `http://registry.x-tags.org/customtag` URL as a WebHook
-
-The registry only responds to tags in the following format xtag-vX.X.X.  This means that if you're updating master or other branches the registry will ignore it.  If you want to tell the registry to update its information about your component, you have to use that tag format.  We also have a Grunt task that will automatically bump the version and create an appropriate tag.
-
-```shell
-// Bump version and create a tag
-$ grunt bump:patch
-
-// Push the tags and the registry will update.
-$ git push --tags
-```
-
-
-
-
-
-
-
-
-
