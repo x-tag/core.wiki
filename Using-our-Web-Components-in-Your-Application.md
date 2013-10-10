@@ -36,7 +36,7 @@ Now that you're armed with these tools, let's add X-Tag to your project.
 $ bower install x-tag-core    // this will download our core library and the document.register polyfill library.
 ```
 
-Bower downloads these libraries to ./components/ and while you *could* make that entire directory public on your website and reference them, it's messy and probably not a good idea.  So let's build x-tag-core and place it in a reasonable location within your application.
+Bower downloads these libraries to ./bower_components/ and while you *could* make that entire directory public on your website and reference them, it's messy and probably not a good idea.  So let's build x-tag-core and place it in a reasonable location within your application.
 
 In this case, I'm going to assume that you have a ./public/ directory where you host your js/css/img and other static assets from.
 
@@ -94,7 +94,7 @@ For example:
 If you followed the steps above, then you all you have to do is find a component that you would like to use and run the following commands:
 
 ```shell
-$ bower install x-tag-accordion  // downloads x-accordion to ./components/
+$ bower install x-tag-accordion  // downloads x-accordion to ./bower_components/
 $ grunt smush-components       // rebuilds the components files including x-accordion
 ```
 
@@ -104,6 +104,8 @@ Use Bower search:
 ```shell
 $ bower search x-tag   // lists all x-tag components
 ```
-**OR**
+Checkout [Brick](http://mozilla.github.io/brick/)
 
-Check out our official [X-Tag Registry](http://registry.x-tags.org/)
+Visit our official [X-Tag Registry](http://registry.x-tags.org/)
+
+Visit [Custom Elements dot IO](http://customelements.io/)
