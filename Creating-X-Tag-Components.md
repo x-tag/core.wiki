@@ -16,7 +16,7 @@
 // Clone the stub repo
 $ git clone git://github.com/x-tag/web-component-stub.git
 
-// Make of copy
+// Make a copy
 $ cp -r web-component-stub [your-component]
 
 $ cd [your-component]
