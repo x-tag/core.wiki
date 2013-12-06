@@ -70,7 +70,7 @@ Once you've created a component, the next step is to share it with other develop
 
 ```shell
 // Bower requires a unique component name and the git read-only url of the component.
-$ bower registry [unique-component-name] git://github.com/[you]/[your-component].git
+$ bower register [unique-component-name] git://github.com/[you]/[your-component].git
 ```
 Once it's published to Bower, you can use it your other projects by running
 ```shell
