@@ -104,7 +104,6 @@ Use Bower search:
 ```shell
 $ bower search x-tag   // lists all x-tag components
 ```
-Checkout [Brick](http://mozilla.github.io/brick/)
 
 Visit our official [X-Tag Registry](http://registry.x-tags.org/)
 
