@@ -1,5 +1,5 @@
-Work Completion: September 29th 2014
-Release Date: November 6th 2014
+### Work Completion: _September 29th 2014_
+### Release Date: _November 6th 2014_
 
 # Library
 
