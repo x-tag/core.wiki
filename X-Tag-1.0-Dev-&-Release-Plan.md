@@ -9,6 +9,8 @@
 * Refresh events to reduce code complexity
 * Remove auto-delegation from event code
 * Allow `.shadow` to work even if createShadowRoot doesn't exist.  Drop the content into innerHTML (appendChild).
+* Allow pseudos to be defined on an element, for use only on the element.  Currently they're global.
+
 
 # Site
 
