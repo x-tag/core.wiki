@@ -4,10 +4,11 @@
 # Library
 
 * Rewrite accessor linkage code
-* Remove `name` option, and automatically dash attributes based on capitalization of keys
+* Automatically dash accessor attributes based on capitalization of keys, if name is provided it will take priority.
 * Remove the `xtag.ready()` method, no one uses it, was a one-off thing to help a crazy Moz app
 * Refresh events to reduce code complexity
 * Remove auto-delegation from event code
+* Allow `.shadow` to work even if createShadowRoot doesn't exist.  Drop the content into innerHTML (appendChild).
 
 # Site
 
