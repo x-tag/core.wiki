@@ -3,7 +3,7 @@
 
 # Library
 
-* Rewrite accessor linkage code
+* Rewrite accessor linkage code (remove unlink/skip option)  it should loop
 * Automatically dash accessor attributes based on capitalization of keys, if name is provided it will take priority.
 * Remove auto-delegation from event code
 * Allow `.shadow` to work even if createShadowRoot doesn't exist.  Drop the content into innerHTML (appendChild).
