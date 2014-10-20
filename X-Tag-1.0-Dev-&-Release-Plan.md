@@ -5,19 +5,16 @@
 
 * Rewrite accessor linkage code
 * Automatically dash accessor attributes based on capitalization of keys, if name is provided it will take priority.
-* Remove the `xtag.ready()` method, no one uses it, was a one-off thing to help a crazy Moz app
-* Refresh events to reduce code complexity
 * Remove auto-delegation from event code
 * Allow `.shadow` to work even if createShadowRoot doesn't exist.  Drop the content into innerHTML (appendChild).
 * Allow pseudos to be defined on an element, for use only on the element.  Currently they're global.
-
+(create a pseudo that does this instead of adding it to core.)
 
 # Site
 
-* Move X-Tag off of Mozilla's dev servers
 * Revamp the site with a new layout (based on Deck and Slidemenu)
 * Add more demos
-* Document every major object type, method, and feature of the library
+* Document every major object type, method, and feature of the library  (readme.io)
 
 # Miscellaneous
 
