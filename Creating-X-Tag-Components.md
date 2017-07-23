@@ -4,7 +4,7 @@
 
 [Nodejs and NPM](http://nodejs.org/)
 
-[Bower Package Manager](http://twitter.github.com/bower/)
+[Bower Package Manager](https://bower.io)
 
 [Gruntjs ](http://gruntjs.com/)
 
